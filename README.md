@@ -11,7 +11,7 @@
 
   <p>
     <a href="https://xorigox.com/"><strong>官方网站</strong></a> ·
-    <a href="https://github.com/miloquinn/origo-x/releases/latest"><strong>下载最新版</strong></a> ·
+    <a href="https://github.com/miloquinn/origo-reader/releases/latest"><strong>下载最新版</strong></a> ·
     <a href="https://github.com/miloquinn/origo-source-protocol"><strong>ORSP 书源协议</strong></a> ·
     <a href="LICENSE"><strong>AGPL-3.0 许可</strong></a>
   </p>
@@ -26,8 +26,8 @@
 | 平台 / 渠道 | 说明 | 入口 |
 | --- | --- | --- |
 | **官网下载中心** | 各平台最新直装包、TestFlight 内测、更新日志与使用文档 | [xorigox.com/download](https://xorigox.com/download) |
-| **GitHub Releases** | Android APK · Windows 安装包 · macOS DMG · Linux · IPA | [Releases](https://github.com/miloquinn/origo-x/releases/latest) |
-| **问题反馈** | Bug 反馈、功能建议与书源兼容性讨论 | [GitHub Issues](https://github.com/miloquinn/origo-x/issues) |
+| **GitHub Releases** | Android APK · Windows 安装包 · macOS DMG · Linux · IPA | [Releases](https://github.com/miloquinn/origo-reader/releases/latest) |
+| **问题反馈** | Bug 反馈、功能建议与书源兼容性讨论 | [GitHub Issues](https://github.com/miloquinn/origo-reader/issues) |
 
 ---
 
@@ -107,5 +107,5 @@ flutter run
 ## 书源合规边界与开源许可
 
 - **第三方书源声明**：开元阅读（Origo Reader）不预装、不内置、不推荐任何第三方书源，也不运营或分发官方书源目录。应用仅在用户主动添加后直接请求外部服务。详见 [SOURCE_POLICY.md](SOURCE_POLICY.md)。
-- **权利报告与反馈**：如发现仓储或官方材料存在权利问题，请通过 [GitHub Issues](https://github.com/miloquinn/origo-x/issues) 联系我们。
+- **权利报告与反馈**：如发现仓储或官方材料存在权利问题，请通过 [GitHub Issues](https://github.com/miloquinn/origo-reader/issues) 联系我们。
 - **开源许可**：当前仓库阅读器代码采用 [AGPL-3.0-only](LICENSE) 许可，历史提交至 `v1.0.0` 的 [MIT 许可](LICENSE-MIT-LEGACY) 保持有效，随附字体许可保存在 `assets/fonts/licenses/`。完整说明见 [LICENSING.md](LICENSING.md)。

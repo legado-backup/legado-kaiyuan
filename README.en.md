@@ -11,7 +11,7 @@
 
   <p>
     <a href="https://xorigox.com/en"><strong>Website</strong></a> ·
-    <a href="https://github.com/miloquinn/origo-x/releases/latest"><strong>Latest Release</strong></a> ·
+    <a href="https://github.com/miloquinn/origo-reader/releases/latest"><strong>Latest Release</strong></a> ·
     <a href="https://github.com/miloquinn/origo-source-protocol"><strong>ORSP Protocol</strong></a> ·
     <a href="LICENSE"><strong>AGPL-3.0 License</strong></a>
   </p>
@@ -26,8 +26,8 @@
 | Platform / Channel | Notes | Link |
 | --- | --- | --- |
 | **Official Website** | Installers, TestFlight beta, release notes, and documentation | [xorigox.com/en/download](https://xorigox.com/en/download) |
-| **GitHub Releases** | Android APK · Windows Installer · macOS DMG · Linux · IPA | [Releases](https://github.com/miloquinn/origo-x/releases/latest) |
-| **Issue Tracker** | Bug reports, feature requests, and compatibility feedback | [GitHub Issues](https://github.com/miloquinn/origo-x/issues) |
+| **GitHub Releases** | Android APK · Windows Installer · macOS DMG · Linux · IPA | [Releases](https://github.com/miloquinn/origo-reader/releases/latest) |
+| **Issue Tracker** | Bug reports, feature requests, and compatibility feedback | [GitHub Issues](https://github.com/miloquinn/origo-reader/issues) |
 
 ---
 
@@ -107,5 +107,5 @@ Platform projects use neutral example identifiers and include no maintainer sign
 ## Content Policy & Licensing
 
 - **Third-Party Sources**: Official Origo Reader distributions do not preinstall, bundle, or recommend any third-party book sources or directories. Every source address is entered directly by the user. See [SOURCE_POLICY.md](SOURCE_POLICY.md).
-- **Rights & Complaints**: Report any content or rights concerns via [GitHub Issues](https://github.com/miloquinn/origo-x/issues).
+- **Rights & Complaints**: Report any content or rights concerns via [GitHub Issues](https://github.com/miloquinn/origo-reader/issues).
 - **License**: Reader code is licensed under [AGPL-3.0-only](LICENSE). Historical MIT licensing up to `v1.0.0` remains valid in [LICENSE-MIT-LEGACY](LICENSE-MIT-LEGACY), and bundled font licenses are located in `assets/fonts/licenses/`. See [LICENSING.md](LICENSING.md).
